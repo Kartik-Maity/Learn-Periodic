@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz – Learn Periodic Table</title>
+  <meta name="description" content="Test your chemistry knowledge with our interactive periodic table quiz. 5 modes including practice, speed round, and survival." />
+  <meta name="google-site-verification" content="X0-TQC7U7wdaDBmbDl1Ed0R5_-x1hXvKlxxH3tI3vWg" />
+  <link rel="icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link" aria-label="Learn Periodic Table – Home">
+        <img src="logo.png" alt="Logo" class="logo-img" />
+        <span class="logo-text">Periodic Table</span>
+      </a>
+      <div class="search-wrap">
+        <div class="search-box-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input id="global-search" type="search" placeholder="Search elements…" autocomplete="off" aria-label="Search elements" />
+          <div id="search-dropdown" class="search-dropdown hidden" role="listbox" aria-label="Search results"></div>
+        </div>
+      </div>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Table</a>
+        <a href="quiz.html" class="nav-link active">Quiz</a>
+        <a href="compare.html" class="nav-link">Compare</a>
+      </nav>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="hamburger-icon"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav hidden" id="mobile-nav">
+      <a href="index.html" class="mobile-nav-link">🏠 Table</a>
+      <a href="quiz.html" class="mobile-nav-link active">🎯 Quiz</a>
+      <a href="compare.html" class="mobile-nav-link">⇄ Compare</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="quiz-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3 class="footer-title">Periodic Table <span class="accent">Pro</span></h3>
+        <p>A modern, interactive way to explore chemical elements, test your knowledge, and compare properties.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Interactive Table</a>
+          <a href="quiz.html">Knowledge Quiz</a>
+          <a href="compare.html">Compare Elements</a>
+        </nav>
+      </div>
+      <div class="footer-creator">
+        <h4>Creator</h4>
+        <div class="creator-card">
+          <p>Designed &amp; Developed by<br/>
+            <a href="creator.jpg" target="_blank" rel="noopener noreferrer" class="creator-name">Kartik Maity</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p id="footer-year"></p>
+      <div class="footer-tech">Built with Modern Web Tech <span class="accent">⚛</span></div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('footer-year').textContent = '© ' + new Date().getFullYear() + ' Learn Periodic Table. All rights reserved.';
+    initQuiz();
+  </script>
+</body>
+</html>
